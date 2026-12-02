@@ -127,6 +127,43 @@ window.PROJECTS = [
     },
   },
   {
+    id: 'karaoke',
+    title: 'Karaoké',
+    kind: 'Application de bureau · Windows, macOS, Linux',
+    status: 'done',
+    images: [
+      { src: 'assets/img/karaoke.webp', alt: 'Le lecteur Karaoké : tonalité à +2 demi-tons, tempo à 95 %, voix coupée, batterie, basse et autres instruments actifs' },
+      { src: 'assets/img/gallery/karaoke-export.webp', alt: 'Fenêtre d\'export : MP3 ou WAV, qualité, une piste par fichier, résumé des réglages appliqués' },
+      { src: 'assets/img/gallery/karaoke-setup.webp', alt: 'Fenêtre des composants : dossier choisi, FFmpeg et moteur de séparation à télécharger avec leur poids' },
+    ],
+    accent: '#db2777',
+    description:
+      'Karaoké de bureau : tonalité demi-ton par demi-ton et tempo en temps réel, voix et instruments ' +
+      'séparés par intelligence artificielle (Demucs, BS-RoFormer) pour chanter sur la musique seule, ' +
+      'puis export en MP3. Gros boutons colorés, utilisable au clavier.',
+    tags: ['Electron', 'Web Audio', 'Rubber Band', 'PyTorch', 'BS-RoFormer'],
+    url: null,
+    linkLabel: 'Ouvrir',
+    repo: 'https://github.com/Ghomerr/karaoke',
+    downloads: {
+      version: 'v1.0.0',
+      release: 'https://github.com/Ghomerr/karaoke/releases/tag/v1.0.0',
+      files: [
+        { os: 'windows', label: 'Windows', note: 'Installateur', size: '114 Mo',
+          url: 'https://github.com/Ghomerr/karaoke/releases/download/v1.0.0/Karaoke-1.0.0-windows-installation.exe' },
+        { os: 'macos', label: 'macOS', note: 'Apple Silicon', size: '118 Mo',
+          url: 'https://github.com/Ghomerr/karaoke/releases/download/v1.0.0/Karaoke-1.0.0-mac-arm64.dmg' },
+        { os: 'linux', label: 'Linux', note: 'AppImage', size: '124 Mo',
+          url: 'https://github.com/Ghomerr/karaoke/releases/download/v1.0.0/Karaoke-1.0.0-linux-x86_64.AppImage' },
+      ],
+      // Liens secondaires, sous les boutons
+      extra: [
+        { os: 'macos', label: 'Mac Intel', url: 'https://github.com/Ghomerr/karaoke/releases/download/v1.0.0/Karaoke-1.0.0-mac-x64.dmg' },
+        { os: 'windows', label: 'Windows portable', url: 'https://github.com/Ghomerr/karaoke/releases/download/v1.0.0/Karaoke-1.0.0-windows-portable.zip' },
+      ],
+    },
+  },
+  {
     id: 'skull-king',
     title: 'Skull King',
     kind: 'Jeu de cartes multijoueur · Web',
